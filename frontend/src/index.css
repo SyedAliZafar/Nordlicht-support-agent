@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background: #2d6a4f;
+  color: #fff;
+}
+
+/* Thin scrollbars — light surfaces */
+.scroll-light {
+  scrollbar-width: thin;
+  scrollbar-color: #c6d0ca transparent;
+}
+.scroll-light::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.scroll-light::-webkit-scrollbar-thumb {
+  background: #c6d0ca;
+  border-radius: 3px;
+}
+.scroll-light::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* Thin scrollbars — dark console */
+.scroll-dark {
+  scrollbar-width: thin;
+  scrollbar-color: #2a3b33 transparent;
+}
+.scroll-dark::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.scroll-dark::-webkit-scrollbar-thumb {
+  background: #2a3b33;
+  border-radius: 3px;
+}
+.scroll-dark::-webkit-scrollbar-track {
+  background: transparent;
+}
